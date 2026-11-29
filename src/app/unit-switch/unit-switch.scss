@@ -1,8 +1,8 @@
 .switch-container {
     position: relative;
     display: inline-flex;
-    background-color: var(--color-surface-muted);
     padding: 4px;
+    background-color: var(--color-surface-muted);
     border-radius: 10px;
 
     &:has(#kg:checked)::before {
@@ -11,13 +11,13 @@
 }
 
 .switch-container::before {
-    content: '';
     position: absolute;
-    pointer-events: none;
     top: 4px;
     bottom: 4px;
     left: 4px;
     width: calc(50% - 4px);
+    pointer-events: none;
+    content: '';
     background-color: var(--color-surface);
     border-radius: 6px;
     transition: transform 200ms ease;
@@ -25,9 +25,9 @@
 
 .switch-option {
     position: absolute;
-    opacity: 0;
     width: 1px;
     height: 1px;
+    opacity: 0;
 }
 
 .switch-label {
@@ -35,11 +35,11 @@
     z-index: 1;
     flex: 1;
     padding: 6px 16px;
-    border-radius: 6px;
     font-weight: 500;
     color: var(--color-text-secondary);
     text-align: center;
     cursor: pointer;
+    border-radius: 6px;
     transition:
         background-color 150ms ease,
         color 150ms ease;
@@ -55,10 +55,10 @@ input:checked + .switch-label {
 }
 
 .display-unit-header {
-    text-align: center;
     margin: 0 0 4px;
     font-size: 12px;
-    line-height: 1.2;
     font-weight: 500;
+    line-height: 1.2;
     color: var(--color-text-secondary);
+    text-align: center;
 }

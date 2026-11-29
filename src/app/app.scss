@@ -1,12 +1,12 @@
 :host {
+    box-sizing: border-box;
     display: flex;
-    background-color: var(--color-background);
     flex-direction: column;
+    gap: 16px;
     min-height: 100dvh;
     padding: 16px;
     padding-bottom: calc(16px + env(safe-area-inset-bottom));
-    box-sizing: border-box;
-    gap: 16px;
+    background-color: var(--color-background);
 }
 
 header {
@@ -16,32 +16,30 @@ header {
 
 .chart-area {
     position: relative;
-    background-color: var(--color-surface);
     width: 100%;
     height: clamp(200px, 35dvh, 320px);
-    border-radius: 12px;
     color: var(--color-text-secondary);
+    background-color: var(--color-surface);
+    border-radius: 12px;
 }
 
 .empty-chart-message-container {
     display: flex;
-    height: 100%;
-    justify-content: center;
     align-items: center;
-
+    justify-content: center;
+    height: 100%;
     padding: 0 16px;
 }
 
 .add-weight-message {
-    font-size: 24px;
     margin: 0;
-    text-align: center;
-
     font-family: system-ui, sans-serif;
+    font-size: 24px;
+    text-align: center;
 }
 
 .log-weight-message {
+    margin-bottom: -6px;
     font-size: 16px;
     font-weight: 500;
-    margin-bottom: -6px;
 }
