@@ -5,20 +5,28 @@
         <div class="weight-main">
             @if (currentWeight()) {
                 <span class="weight-value">
-                {{ convertedWeight()?.weight | number: '1.0-1' }}
-            </span>
+                    {{ convertedWeight()?.weight | number: '1.0-1' }}
+                </span>
             } @else {
                 <span class="weight-value"> &mdash; </span>
             }
 
             <span class="weight-unit">
-            {{ convertedWeight()?.unit }}
-        </span>
+                {{ convertedWeight()?.unit }}
+            </span>
         </div>
-        <div class="difference-badge"
-             >
-            {{ weightDifference() }} {{ currentUnit() }}
-        </div>
+        @if (weightDifference() !== undefined) {
+            <div class="difference-badge-container">
+                <div class="difference-badge">
+                    {{
+                        ((weightDifference() ?? 0) > 0 ? '+' : '') +
+                            (weightDifference() | number: '1.0-1')
+                    }}
+                    {{ currentUnit() }}
+                </div>
+                <p class="last-entry-message">vs. previous</p>
+            </div>
+        }
     </div>
     <div>
         @if (currentWeight()) {

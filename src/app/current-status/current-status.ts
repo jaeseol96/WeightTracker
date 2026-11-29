@@ -1,9 +1,8 @@
 import { Component, computed, inject, input } from '@angular/core';
-import { WeightEntry } from '../models/weight-entry.model';
 import { WeightUnit } from '../models/weight-value.model';
 import { DatePipe, DecimalPipe } from '@angular/common';
 import { UnitConverterService } from '../services/unit-converter-service';
-import {WeightEntryService} from '../services/weight-entry.service';
+import { WeightEntryService } from '../services/weight-entry.service';
 
 @Component({
     imports: [DatePipe, DecimalPipe],
@@ -28,13 +27,16 @@ export class CurrentStatus {
     });
 
     weightDifference = computed(() => {
-        const current = this.currentWeight()
-        const prev = this.weightEntryService.previousEntry();
+        const current = this.convertedWeight();
+        const prevCheck = this.weightEntryService.previousEntry();
+        const prev = prevCheck
+            ? this.unitConvertService.convertWeight(prevCheck, this.currentUnit())
+            : undefined;
 
         if (current === undefined || prev === undefined) {
             return undefined;
         }
 
         return current.weight - prev.weight;
-    })
+    });
 }
