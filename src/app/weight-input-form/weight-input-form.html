@@ -27,6 +27,7 @@
                 [value]="selectedDate"
                 id="inputDate"
                 #dateInput
+                [max]="today"
                 (change)="onDateChange(dateInput.value)"
             />
         </div>

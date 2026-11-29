@@ -34,6 +34,10 @@ export class WeightInputForm {
         }
     }
 
+    get today() {
+        return formatDate(new Date(), 'yyyy-MM-dd', 'en-US');
+    }
+
     onSubmit() {
         const weight = this.weight;
 
