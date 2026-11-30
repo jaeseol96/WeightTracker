@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
     templateUrl: './title.html',
 })
 export class Title {
-    title: string = 'Weight Tracker';
+    title: string = 'Checkin';
 }
