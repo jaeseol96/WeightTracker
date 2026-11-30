@@ -1,4 +1,4 @@
-# WeightTracker
+# Checkin
 
 A lightweight, mobile-friendly weight tracking app built with Angular. Log your weight, visualize your progress over time, and keep your records locally on your own device.
 
