@@ -6,7 +6,7 @@ Note: This app is designed to be used only on mobile devices, and does not scale
 
 ## About This Project
 
-I built Checkin as a personal project to practice modern Angular development while creating a simple tool to monitor weight changes over time.
+I built Checkin as a personal project out of necessity to stop using my notes app, and to practice modern Angular development while creating a simple tool to track weight changes over time.
 
 The project focuses on building a responsive, mobile-friendly interface, managing application state with Angular Signals, and visualizing data using Chart.js.
 
